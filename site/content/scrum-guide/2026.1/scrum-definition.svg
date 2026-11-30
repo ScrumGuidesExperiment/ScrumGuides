@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d">
   <title id="t">Scrum</title>
-  <desc id="d">Three bands. The five values support the artifacts and their commitments, and the loops adapt them. What is intended is in the Product Backlog, whose commitment is the Product Goal, adapted in the Direction Loop. What is happening is in the Cycle Backlog, whose commitment is the Cycle Goal, adapted in the Objective Loop. What has happened is in the Increment, whose commitment is the Definition of Done. How the Scrum Team works is in the System of Work, whose commitment is the System Aim and which includes the Definition of Done. The System Adaptation Loop adapts the Definition of Done and the System Aim. The Understanding Loop adapts the Product Backlog and the Plan Loop adapts the Cycle Backlog. Above the bands, the Scrum Team is accountable as a whole for all the work the Product Goal depends on, and holds Product Ownership, Product Development and System Ownership.</desc>
+  <desc id="d">Three bands. The five values support the artifacts and their commitments, and the loops adapt them. What is intended is in the Product Backlog, whose commitment is the Product Goal, adapted in the Direction Loop. What is happening is in the Cycle Backlog, whose commitment is the Cycle Goal, adapted in the Objective Loop. What has happened is in the Increment, whose commitment is the Definition of Done. How the Scrum Team works is in the System of Work, whose commitment is the System Aim and which includes the Definition of Done. The System Loop adapts the Definition of Done and the System Aim. The Understanding Loop adapts the Product Backlog and the Plan Loop adapts the Cycle Backlog. Above the bands, the Scrum Team is accountable as a whole for all the work the Product Goal depends on, and holds Product Ownership, Product Development and System Ownership.</desc>
 
   <style>
     svg { --bg:#ffffff; --ink:#111827; --muted:#6b7280; --faint:#9ca3af; --line:#d7dbe0; --panel:#f8f9fa; --band:#f1f3f5; --accent:#0f766e; --accent-ink:#0b5e57; --accent-soft:#e6f4f1; --warm:#9a3412; --warm-soft:#fdf1e7;
@@ -75,7 +75,7 @@
   <text class="note" x="464" y="277" text-anchor="middle">a Cycle lasts as long as one Cycle Goal</text>
 
   <rect class="box" x="752" y="206" width="240" height="80" rx="8"/>
-  <text class="lname" x="872" y="230" text-anchor="middle">System Adaptation Loop</text>
+  <text class="lname" x="872" y="230" text-anchor="middle">System Loop</text>
   <text class="body" x="872" y="248" text-anchor="middle">changes how the Scrum Team works</text>
   <text class="note" x="872" y="264" text-anchor="middle">the only loop that inspects</text>
   <text class="note" x="872" y="277" text-anchor="middle">the Scrum Team itself</text>

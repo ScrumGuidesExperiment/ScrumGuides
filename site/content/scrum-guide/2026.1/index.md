@@ -120,6 +120,12 @@ aliases:
 
 ---
 
+## Purpose of this Guide
+
+Most work worth doing creates something that does not yet exist. Nobody can fully know in advance what will be valuable, how long it will take, or what will go wrong. Scrum is a way for a team to find out quickly and change course on what it learns, instead of discovering at the end that it built the wrong thing.
+
+This Guide states the least that must be in place for that to happen. It is short on purpose. Everything a team adds, its practices, tools, meetings and techniques, is chosen to fit its own work.
+
 ## Foundations
 
 Scrum rests on nine principles for developing something that does not yet exist.
@@ -130,7 +136,7 @@ The people who receive the work determine its value.
 
 ### Uncertainty
 
-Forecasts of work that has never been done before do not reliably match what happens.
+Nobody knows in advance which outcomes the people receiving the work will value. Forecasts of what will be built, and of how long it will take, do not reliably match what happens. The larger uncertainty is usually what to build, not when it will be finished.
 
 ### Evidence
 
@@ -138,13 +144,13 @@ A forecast states what people expect. A result shows what happened. Activity and
 
 ### Correction
 
-Correction requires four things together: a result, a standard agreed before the result is known, someone who sees the comparison and decides, and the authority to change the work that follows.
+Correction requires four things together: a result, something to compare it with, someone who sees the comparison and decides, and the authority to change the work that follows.
 
-No variance can be found against a standard chosen to fit the result. Everything done since the last comparison against a standard is unverified.
+A result can be compared with a standard agreed before it was known. A result judged against a standard chosen afterwards can always be made to fit. A result can also show something nobody thought to ask about. Both are reasons to change course. Everything done since the last comparison is unverified.
 
 ### Cost of Correction
 
-A known variance is acted on before more work is built on it. The interval between inspections is settled by observation, and it differs from one kind of work to another. Long intervals leave more unverified work at risk. Frequent inspections take effort that could go into the work.
+A gap between what was intended and what happened is acted on before more work is built on it. The interval between inspections is settled by observation, and it differs from one kind of work to another. Long intervals leave more unverified work at risk. Frequent inspections take effort that could go into the work.
 
 ### Reporting
 
@@ -163,6 +169,8 @@ No procedure prepared in advance covers everything that can happen. A procedure 
 The right to decide moves more easily than the knowledge a good decision needs. Some knowledge can be written down and sent without loss. A decision that depends on knowledge that cannot be sent belongs with the people who hold it.
 
 Knowledge is held in pieces by the people deciding, doing and receiving the work. A decision made without drawing on all of them is made on part of what is known.
+
+Together these principles are empiricism: deciding from what has happened rather than from what was predicted.
 
 ---
 
@@ -186,15 +194,17 @@ Successful use of Scrum depends on people becoming more proficient in living the
 
 Scrum defines four accountabilities. The Scrum Team holds one as a whole. Each of the other three may be held by one person or by several, and its holders answer for it together. No part of an accountability is held by anyone who does not answer for the whole. The Scrum Team can always name who holds each one. A person may hold more than one accountability, and holders may change.
 
+An accountability is defined by what is answered for, not by how many people answer. Product Development has always been held by several people, who answer together for the Increment. Product Ownership and System Ownership work the same way. What matters is that someone answers for each whole, that the Scrum Team can always say who, and that no decision falls between holders. A single holder makes that easy to see, and several holders who answer as one meet the same need. An accountability nobody answers for, or one split so that each holder answers for only part, is not met.
+
 ### Scrum Team
 
 The whole Scrum Team is accountable for all the work the Product Goal depends on. It is a cohesive team focused on the Product Goal.
 
-The Scrum Team has the skills and authority to create value each Cycle. Its members decide among themselves who does what, when and how. There are no sub-teams or hierarchies within it. The organization structures and empowers the Scrum Team to manage its own work.
+The Scrum Team has the skills and authority to do all the work the Product Goal depends on. The Scrum Team is cross-functional. Its members decide among themselves who does what, when and how. This is self-management. There are no sub-teams or hierarchies within it. The organization structures and empowers the Scrum Team to manage its own work.
 
 ### Product Development
 
-Product Development is accountability for the Increment. Its holders, the Product Developers, create the Cycle Backlog and meet the Definition of Done.
+Product Development is accountability for the Increment. Its holders, the Product Developers, are accountable for the Cycle Backlog and meet the Definition of Done.
 
 ### Product Ownership
 
@@ -204,7 +214,7 @@ Its holders set and communicate the Product Goal, create and communicate Product
 
 ### System Ownership
 
-System Ownership is accountability for the effectiveness of the System of Work and for every loop closing. The System of Work is effective when it serves the System Aim. Its holders ensure the System of Work is described and visible. Its holders answer for Scrum being understood within the Scrum Team and the organization. Its holders may require a loop to close and may act on anything that prevents it from closing. Their authority does not extend to the decision any loop closes on, including changes to the System of Work.
+System Ownership is accountability for the effectiveness of the System of Work and for every loop closing. The System of Work is effective when it serves the System Aim. Its holders ensure the System of Work is described and visible. Its holders answer for Scrum being understood within the Scrum Team and the organization. Its holders may require a loop to close and may act on anything that prevents it from closing, whoever caused it. Their authority does not extend to the decision any loop closes on, including changes to the System of Work.
 
 ## Scrum Loops
 
@@ -216,7 +226,7 @@ Scrum defines how these decisions depend on one another. The Scrum Team determin
 
 The Scrum Team decides what it will try to achieve next, drawing on what the other loops have shown. The loop closes when the Scrum Team sets a Cycle Goal and selects work that could achieve it, and the Product Developers establish their initial plan.
 
-The Cycle Goal is set before the work, so the result can be judged against the original intention. A Cycle lasts as long as one Cycle Goal. A Cycle Goal holds until the Scrum Team sets the next one. Each Cycle begins as the previous one ends, and all work toward the Product Goal takes place within Cycles.
+The Cycle Goal is set before the work, so the result can be judged against the original intention. A Cycle is the span of work toward one Cycle Goal. It begins when the Objective Loop sets a Cycle Goal and ends when the next one is set. A Cycle is not a loop. It is the period the Plan Loop works within. All work toward the Product Goal takes place within Cycles.
 
 ### Plan Loop
 
@@ -226,7 +236,7 @@ The Plan Loop closes more often than the Objective Loop, so the Product Develope
 
 ### Understanding Loop
 
-The Scrum Team uses what it has learned to clarify work that may come next. The loop closes for a piece of work when it is clear enough to attempt, or when it is discarded.
+The Scrum Team uses what it has learned to clarify work that may come next. The loop closes for a Product Backlog item when it is clear enough to attempt, or when it is discarded.
 
 The Understanding Loop closes ahead of the Objective Loop, so each Cycle Goal is built from work understood well enough to select. Work that stays vague cannot be finished, and unfinished work is not evidence.
 
@@ -238,39 +248,39 @@ Feedback on individual items informs the decision. A Scrum Team that only ever r
 
 The Direction Loop closes before each Objective Loop closes, so the Scrum Team knows whether the Increment is valuable before it sets another Cycle Goal.
 
-### System Adaptation Loop
+### System Loop
 
-The Scrum Team inspects how it works, drawing on evidence from the other loops. Before it sets its next Cycle Goal, it changes its System of Work, or confirms from the evidence that the System of Work still serves the System Aim. The System Adaptation Loop is the only loop that inspects the Scrum Team itself.
+The Scrum Team inspects how it works, drawing on evidence from the other loops. Before it sets its next Cycle Goal, it changes its System of Work, or confirms from the evidence that the System of Work still serves the System Aim. The System Loop is the only loop that inspects the Scrum Team itself.
 
 ## Scrum Transparency
 
-Scrum makes visible what is intended, what is happening, what has happened and how the Scrum Team works. Each is shown in one place. Each has one commitment, which gives people a common basis for judging what they see and is adapted in one loop.
+Scrum makes visible what is intended, what is happening, what has happened and how the Scrum Team works. Each is made transparent. Each has one commitment, which gives people a common basis for judging what they see and is adapted in one loop.
 
 ### Product Backlog
 
-The Product Backlog shows what is intended. It is the single, ordered source of the Scrum Team's work to improve the product, and it emerges as the Scrum Team learns. The Product Developers who will do a piece of work judge whether they can finish it.
+The Product Backlog shows what is intended. It is the single, ordered source of all work to improve the product, however many Scrum Teams work on it, and it emerges as the Scrum Team learns. Each entry in the Product Backlog is a Product Backlog item: something the Scrum Team might do to improve the product, described well enough to be ordered. The Product Developers who will do a Product Backlog item judge whether they can finish it.
 
 ### Cycle Backlog
 
-The Cycle Backlog shows what is happening. It contains the Cycle Goal, the work selected and the Product Developers' plan for adding the selected work to the Increment. The Product Developers update it as they learn.
+The Cycle Backlog makes what is happening transparent, so that progress toward the Cycle Goal can be seen at any time and the Product Developers can adapt their plan while it can still change the outcome. Its commitment is the Cycle Goal.
 
 ### Increment
 
-The Increment shows what has happened. The Increment is the whole of the usable product as it stands. It may be delivered whenever new work becomes part of it.
+The Increment shows what has happened. The Increment is the whole of the usable product as it stands. It may be released whenever the holders of Product Ownership choose, not only when new work is added.
 
-The Increment is used by at least some real users. What real users do with the Increment provides evidence of value.
+The Increment is used by at least some real users. What real users do with the Increment provides evidence of value. Where release must be restricted, real users may be a small group chosen for the purpose. Until some real user has used the Increment, its value is a forecast, not evidence.
 
 ### System of Work
 
-The System of Work shows how the Scrum Team works. It is an emergent description of the Scrum Team's workflow, practices and policies, visible to the Scrum Team and the people it works with. It includes the Definition of Done, which remains the Increment's commitment.
+The System of Work shows how the Scrum Team works and how that is changing: the flow of work from idea to use, and the practices and policies that shape it. It is not a technical system. It is an emergent description, visible to the Scrum Team and the people it works with. It includes the Definition of Done, which remains the Increment's commitment.
 
 ## Commitments
 
-The Product Backlog, the Cycle Backlog, the Increment and the System of Work each have one commitment. The Product Goal states what the Product Backlog is for, the Cycle Goal what the Cycle Backlog is for, the Definition of Done what the Increment is for, and the System Aim what the System of Work is for.
+The Product Backlog, the Cycle Backlog, the Increment and the System of Work each have one commitment. The Product Goal states what the Product Backlog is for, the Cycle Goal what the Cycle Backlog is for, the Definition of Done what the Increment is for, and the System Aim what the System of Work is for. The Product Goal is in the Product Backlog, the Cycle Goal in the Cycle Backlog, and the Definition of Done and the System Aim in the System of Work.
 
 ### Product Goal
 
-The Product Goal is the future state of the product the Scrum Team seeks to achieve. The Product Goal is in the Product Backlog, and the rest of the Product Backlog emerges to fulfill it. The Scrum Team pursues one Product Goal at a time, and fulfills or abandons it before taking on another. The Product Goal is adapted in the Direction Loop.
+The Product Goal is the future state of the product the Scrum Team seeks to achieve. The Product Goal is in the Product Backlog and is its focus. The Product Backlog may also hold what is learned about possible future Product Goals. A product has one Product Goal at a time, which every Scrum Team working on the product pursues, and it is fulfilled or abandoned before another is taken on. The Product Goal is adapted in the Direction Loop.
 
 A product is a vehicle to deliver value. It has a clear boundary, known stakeholders, and well-defined users or customers. A product could be a service, a physical good, or something more abstract.
 
@@ -282,11 +292,11 @@ The Cycle Goal is the single outcome the Scrum Team sets as its next objective a
 
 The Definition of Done is the shared standard work must meet to be usable and to become part of the Increment. Work that does not meet the Definition of Done cannot be released or inspected in the Direction Loop, and may need to be reconsidered. Meeting that standard establishes that the Increment is usable.
 
-If the Definition of Done is part of the standards of the organization, all Scrum Teams must follow it as a minimum. If it is not an organizational standard, the Scrum Team must create a Definition of Done appropriate for the product. Scrum Teams working on the same product share a Definition of Done. The Definition of Done applies to every item and the product. The Scrum Team adapts the Definition of Done in the System Adaptation Loop, without going below any organizational standard.
+If the Definition of Done is part of the standards of the organization, all Scrum Teams must follow it as a minimum. If it is not an organizational standard, the Scrum Team must create a Definition of Done appropriate for the product. Scrum Teams working on the same product share a Definition of Done. The Definition of Done applies to every item and the product. The Scrum Team adapts the Definition of Done in the System Loop, without going below any organizational standard.
 
 ### System Aim
 
-The System Aim states whom the System of Work serves and what they should receive from it. The System Aim is a continuing standard against which the Scrum Team assesses and adapts how it works. It is adapted in the System Adaptation Loop.
+The System Aim states whom the System of Work serves and what they should receive from it. The System Aim is a continuing standard against which the Scrum Team assesses and adapts how it works. It is adapted in the System Loop.
 
 ## End Note
 
