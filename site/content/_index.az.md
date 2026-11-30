@@ -23,7 +23,7 @@ home_panels:
       barədə fikriniz varsa, onu hamının görə və qoşula biləcəyi yerdə qoyun.
     cta:
       label: Fikir qaldır
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrum-u yaradanlar barədə
     content: |

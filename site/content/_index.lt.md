@@ -23,7 +23,7 @@ home_panels:
       apie pačią vietą, palikite ją ten, kur visi ją pamatys ir galės prisidėti.
     cta:
       label: Pakelkite mintį
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Apie Scrum kūrėjus
     content: |

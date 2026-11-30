@@ -23,7 +23,7 @@ home_panels:
       vietu, atstājiet to tur, kur visi to redz un var pievienoties.
     cta:
       label: Izvirziet domu
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Par Scrum radītājiem
     content: |

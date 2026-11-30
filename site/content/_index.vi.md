@@ -24,7 +24,7 @@ home_panels:
       hay về chính trang này, hãy để nó ở nơi mọi người thấy được và góp vào được.
     cta:
       label: Nêu một ý
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Về những người tạo ra Scrum
     content: |

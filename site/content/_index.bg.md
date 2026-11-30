@@ -38,7 +38,7 @@ home_panels:
       прилагане или за самия сайт, оставете я там, където всички могат да я видят и да се включат.
     cta:
       label: Повдигнете мисъл
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: За създателите на Scrum
     content: |

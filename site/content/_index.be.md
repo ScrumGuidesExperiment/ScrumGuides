@@ -23,7 +23,7 @@ home_panels:
       сам сайт, пакіньце яе там, дзе ўсе яе ўбачаць і змогуць далучыцца.
     cta:
       label: Падняць думку
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Пра тварцоў Scrum
     content: |

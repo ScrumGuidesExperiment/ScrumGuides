@@ -39,7 +39,7 @@ home_panels:
       discutirla.
     cta:
       label: Proponer una idea
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Sobre los creadores de Scrum
     content: |

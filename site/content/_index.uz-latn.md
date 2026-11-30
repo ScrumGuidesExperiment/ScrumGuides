@@ -24,7 +24,7 @@ home_panels:
       oʻzi haqida fikringiz boʻlsa, uni hamma koʻradigan va qoʻshila oladigan joyga qoldiring.
     cta:
       label: Fikr koʻtarish
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrum yaratuvchilari haqida
     content: |

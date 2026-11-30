@@ -23,7 +23,7 @@ home_panels:
       የሚቀላቀልበት ቦታ ላይ ያስቀምጡት።
     cta:
       label: ሐሳብ ማንሳት
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: ስለ Scrum ፈጣሪዎች
     content: |

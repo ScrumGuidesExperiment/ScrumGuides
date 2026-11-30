@@ -38,7 +38,7 @@ home_panels:
       na samą stronę, zgłoś go tam, gdzie wszyscy mogą go zobaczyć i z nim dyskutować.
     cta:
       label: Zgłoś pomysł
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: O twórcach Scruma
     content: |

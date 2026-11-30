@@ -38,7 +38,7 @@ home_panels:
       útmutatóról vagy magáról az oldalról, tegye oda, ahol mindenki látja és csatlakozhat hozzá.
     cta:
       label: Gondolat felvetése
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: A Scrum megalkotóiról
     content: |

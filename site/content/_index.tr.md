@@ -38,7 +38,7 @@ home_panels:
       kendisi hakkında bir düşünceniz varsa, onu herkesin görebileceği ve katılabileceği bir yere bırakın.
     cta:
       label: Bir düşünce açın
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: "Scrum'ı ortaya koyanlar hakkında"
     content: |

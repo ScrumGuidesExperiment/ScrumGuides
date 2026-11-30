@@ -23,7 +23,7 @@ home_panels:
       дар бораи худи сайт фикре доред, онро дар ҷое гузоред, ки ҳама бинанд ва пайваст шаванд.
     cta:
       label: Фикр бардоштан
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Дар бораи офарандагони Scrum
     content: |

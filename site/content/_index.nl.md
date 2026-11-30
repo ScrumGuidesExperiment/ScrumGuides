@@ -39,7 +39,7 @@ home_panels:
       erover kan meedenken.
     cta:
       label: Een idee inbrengen
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Over de bedenkers van Scrum
     content: |

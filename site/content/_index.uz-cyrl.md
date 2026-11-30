@@ -24,7 +24,7 @@ home_panels:
       ўзи ҳақида фикрингиз бўлса, уни ҳамма кўрадиган ва қўшила оладиган жойга қолдиринг.
     cta:
       label: Фикр кўтариш
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrum яратувчилари ҳақида
     content: |

@@ -37,7 +37,7 @@ home_panels:
       都能看見並討論的地方。
     cta:
       label: 提出想法
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: 關於 Scrum 的創建者
     content: |

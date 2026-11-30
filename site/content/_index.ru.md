@@ -38,7 +38,7 @@ home_panels:
       внедрению или для самого сайта, предложите её там, где её увидят все и смогут обсудить.
     cta:
       label: Предложить идею
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: О создателях Scrum
     content: |

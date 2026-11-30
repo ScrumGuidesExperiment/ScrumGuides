@@ -37,7 +37,7 @@ home_panels:
       samem, jo pustite tam, kjer jo vsi vidijo in se lahko pridružijo.
     cta:
       label: Odprite misel
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: O snovalcih Scruma
     content: |

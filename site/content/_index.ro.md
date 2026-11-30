@@ -39,7 +39,7 @@ home_panels:
       alătura.
     cta:
       label: Deschideți un gând
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Despre creatorii Scrum
     content: |

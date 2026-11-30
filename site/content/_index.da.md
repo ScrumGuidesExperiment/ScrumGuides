@@ -38,7 +38,7 @@ home_panels:
       om selve sitet, så læg den et sted, hvor alle kan se den og tage del i den.
     cta:
       label: Rejs en tanke
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Om Scrums ophavsmænd
     content: |

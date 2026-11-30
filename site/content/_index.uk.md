@@ -39,7 +39,7 @@ home_panels:
       обговорити.
     cta:
       label: Запропонувати ідею
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Про творців Скраму
     content: |

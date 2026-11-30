@@ -39,7 +39,7 @@ param skuName string = 'Free'
 
 var defaultTags = {
   workload: workload
-  managedBy: 'ScrumGuides/ScrumGuide'
+  managedBy: 'ScrumGuidesExperiment/ScrumGuides'
   provisionedBy: 'infra/main.bicep'
 }
 

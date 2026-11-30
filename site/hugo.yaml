@@ -330,7 +330,7 @@ params:
   productionSiteUrl: https://ashy-glacier-04fc55110.5.azurestaticapps.net/
   previewSiteUrl: https://ashy-glacier-04fc55110-preview.centralus.5.azurestaticapps.net/
   supportEmail: support@scrumguides.org
-  githubUrl: https://github.com/ScrumGuides/ScrumGuide
+  githubUrl: https://github.com/ScrumGuidesExperiment/ScrumGuides
   # TODO (run 1): add a 1200x630 PNG for og_image. Social cards do not render SVG.
   og_image: /images/scrum-guide-logo.svg
   logo_image: /images/scrum-guide-logo.svg

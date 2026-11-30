@@ -24,7 +24,7 @@ home_panels:
       жөнүндө оюңуз болсо, аны баары көрө жана кошула алган жерге калтырыңыз.
     cta:
       label: Ой козгоо
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: "Scrum'ду жаратуучулар жөнүндө"
     content: |

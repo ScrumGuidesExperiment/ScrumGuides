@@ -24,7 +24,7 @@ home_panels:
       dan ikut serta.
     cta:
       label: Ajukan sebuah pikiran
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Tentang para pencipta Scrum
     content: |

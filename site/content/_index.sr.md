@@ -37,7 +37,7 @@ home_panels:
       месту, оставите је тамо где је сви могу видети и прикључити се.
     cta:
       label: Отворите мисао
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: О творцима Scrum-а
     content: |

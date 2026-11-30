@@ -24,7 +24,7 @@ home_panels:
       самото место, оставете ја таму каде што сите можат да ја видат и да се приклучат.
     cta:
       label: Отворете мисла
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: За творците на Scrum
     content: |

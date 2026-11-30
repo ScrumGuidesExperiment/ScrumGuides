@@ -41,7 +41,7 @@ home_panels:
       see it and argue with it.
     cta:
       label: Share an idea
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: About the creators of Scrum
     content: |

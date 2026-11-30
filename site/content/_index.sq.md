@@ -24,7 +24,7 @@ home_panels:
       zbatimit ose për faqen vetë, lërini atje ku të gjithë e shohin dhe mund t'i bashkohen.
     cta:
       label: Hapni një mendim
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Për krijuesit e Scrum
     content: |

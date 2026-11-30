@@ -24,7 +24,7 @@ home_panels:
       туралы ойыңыз болса, оны барлығы көріп, қосыла алатын жерге қалдырыңыз.
     cta:
       label: Ой қозғау
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrum-ды жасағандар туралы
     content: |

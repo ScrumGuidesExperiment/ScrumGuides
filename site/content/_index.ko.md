@@ -37,7 +37,7 @@ home_panels:
       자체에 대해 생각이 있다면 누구나 보고 함께 따져볼 수 있는 곳에 올려 주세요.
     cta:
       label: 의견 올리기
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: 스크럼을 만든 사람들
     content: |

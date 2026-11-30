@@ -24,7 +24,7 @@ home_panels:
       თავად საიტზე, დატოვეთ ის იმ ადგილას, სადაც ყველა დაინახავს და შეძლებს შემოერთებას.
     cta:
       label: აზრის დასმა
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrum-ის შემქმნელების შესახებ
     content: |

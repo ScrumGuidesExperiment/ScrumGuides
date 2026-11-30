@@ -38,7 +38,7 @@ home_panels:
       eller om webbplatsen själv, lägg den någonstans där alla kan se den och ta del i den.
     cta:
       label: Väck en tanke
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Om Scrums upphovsmän
     content: |

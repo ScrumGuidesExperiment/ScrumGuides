@@ -1,4 +1,4 @@
-module github.com/ScrumGuides/ScrumGuide/site
+module github.com/ScrumGuidesExperiment/ScrumGuides/site
 
 go 1.24.5
 

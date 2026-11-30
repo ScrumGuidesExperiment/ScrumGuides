@@ -53,7 +53,7 @@ az staticwebapp secrets list --name stapp-scrumguide --resource-group rg-scrumgu
 ```
 
 ```bash
-gh secret set AZURE_STATIC_WEB_APPS_API_TOKEN --repo ScrumGuides/ScrumGuide --body "<token>"
+gh secret set AZURE_STATIC_WEB_APPS_API_TOKEN --repo ScrumGuidesExperiment/ScrumGuides --body "<token>"
 ```
 
 Automating this would need a fine-grained PAT with secrets write, because

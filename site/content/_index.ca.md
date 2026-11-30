@@ -39,7 +39,7 @@ home_panels:
       pugui sumar.
     cta:
       label: Plantegeu un pensament
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Sobre els creadors de Scrum
     content: |

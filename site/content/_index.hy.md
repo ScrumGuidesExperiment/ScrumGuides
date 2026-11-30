@@ -24,7 +24,7 @@ home_panels:
       ունեք, թողեք այն այնտեղ, որտեղ բոլորը կտեսնեն և կկարողանան միանալ։
     cta:
       label: Բարձրացնել միտք
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrum-ի ստեղծողների մասին
     content: |

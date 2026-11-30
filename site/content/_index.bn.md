@@ -23,7 +23,7 @@ home_panels:
       নিয়েই আপনার কোনো ভাবনা থাকলে, তা এমন জায়গায় রাখুন যেখানে সবাই দেখতে ও যোগ দিতে পারে।
     cta:
       label: ভাবনা তোলা
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrum-এর নির্মাতাদের কথা
     content: |

@@ -41,7 +41,7 @@ home_panels:
       ein, wo alle sie sehen und darüber streiten können.
     cta:
       label: Eine Idee einbringen
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Über die Urheber von Scrum
     content: |

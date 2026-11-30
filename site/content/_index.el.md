@@ -40,7 +40,7 @@ home_panels:
       συμμετάσχουν.
     cta:
       label: Θέστε μια σκέψη
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Για τους δημιουργούς του Scrum
     content: |

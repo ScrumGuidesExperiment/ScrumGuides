@@ -37,7 +37,7 @@ home_panels:
       nebo k webu samotnému, uložte ji tam, kde ji všichni uvidí a mohou se k ní připojit.
     cta:
       label: Otevřít myšlenku
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: O tvůrcích Scrumu
     content: |

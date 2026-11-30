@@ -1,7 +1,7 @@
 # Scrum Guide site — specification
 
 Status: draft for review
-Repository: `ScrumGuides/ScrumGuide`
+Repository: `ScrumGuidesExperiment/ScrumGuides`
 Date: 2026-11-19
 
 ---
@@ -28,7 +28,7 @@ The test the site exists to make possible: *is it Scrum?* is answered by whether
 
 | Decision | Choice |
 |---|---|
-| Repository | `ScrumGuides/ScrumGuide` |
+| Repository | `ScrumGuidesExperiment/ScrumGuides` |
 | Platform | Adopt **OpenGuidePlatform** (`nkdAgility/OpenGuidePlatform`) as a Hugo module |
 | Theme | Site-owned skin, document-first, modelled on scrumguides.org |
 | Expansion Pack theme | **Not** reused |
@@ -601,7 +601,7 @@ az staticwebapp secrets list --name swa-scrumguide-prod --resource-group rg-scru
 ```
 
 ```bash
-gh secret set AZURE_STATIC_WEB_APPS_API_TOKEN --repo ScrumGuides/ScrumGuide --body "<token>"
+gh secret set AZURE_STATIC_WEB_APPS_API_TOKEN --repo ScrumGuidesExperiment/ScrumGuides --body "<token>"
 ```
 
 Automating this needs a fine-grained PAT with secrets write, because `GITHUB_TOKEN` cannot write repository secrets. Not worth it for a step that runs once. Revisit only if tokens start rotating.

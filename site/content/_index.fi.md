@@ -38,7 +38,7 @@ home_panels:
       sivustosta itsestään, jätä se paikkaan, jossa kaikki näkevät sen ja voivat osallistua.
     cta:
       label: Nosta ajatus esiin
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Scrumin luojista
     content: |

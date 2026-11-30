@@ -38,7 +38,7 @@ home_panels:
       そのものについてアイデアがあれば、誰もが見て議論できる場所に出してほしい。
     cta:
       label: アイデアを出す
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: スクラムの考案者について
     content: |

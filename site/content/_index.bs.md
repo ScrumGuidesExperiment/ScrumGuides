@@ -23,7 +23,7 @@ home_panels:
       mjestu, ostavite je tamo gdje je svi mogu vidjeti i priključiti se.
     cta:
       label: Otvorite misao
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: O tvorcima Scruma
     content: |

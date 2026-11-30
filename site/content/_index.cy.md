@@ -24,7 +24,7 @@ home_panels:
       gweithredu neu am y safle ei hun, gadewch ef lle y gall pawb ei weld ac ymuno ag ef.
     cta:
       label: Codwch feddwl
-      url: https://github.com/ScrumGuides/ScrumGuide/discussions
+      url: https://github.com/ScrumGuidesExperiment/ScrumGuides/discussions
 
   - title: Am grewyr Scrum
     content: |
