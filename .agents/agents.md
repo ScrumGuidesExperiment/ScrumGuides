@@ -2,7 +2,6 @@
 
 The generated installation record is .OpenGuidePlatform/installation.json; do not edit it by hand. User-owned platform selection, site source and delivery destinations are in .OpenGuidePlatform/settings.yaml. Prepare infers the site inventory from Hugo configuration and source content; do not maintain a page or translation inventory by hand.
 Use ./build.ps1 to prepare, build and validate after content, template or configuration changes.
-When asked to deploy, run ./build.ps1 All -Deploy once. It prepares, builds, validates, deploys and verifies in one pass.
 Use ./build.ps1 -Stage Serve -Target local for local development. Run a full build before committing.
 
 Preserve the bespoke wrapper, supplied/protected PDFs and deliberate multilingual guide structure.
