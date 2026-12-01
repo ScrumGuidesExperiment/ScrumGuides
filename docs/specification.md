@@ -56,7 +56,7 @@ Three sibling sites already import `github.com/nkdAgility/OpenGuidePlatform/syst
 
 Requirement 1 *is* that content model. A third-party Hugo theme (Book, Doks, Hextra) owns `baseof.html`, `single.html` and `list.html` — the same templates the module owns — so taking one means giving up all of the above. Not needed anyway: the Expansion Pack's look is a site-owned CSS file and homepage template, not the platform. KanbanGuides has no `assets/` folder at all.
 
-**Pin** the selected OGP release: `v2.2.2`, platform ring `production`. Do not float.
+**Pin** the selected OGP release: `v2.2.3`, platform ring `production`. Do not float.
 
 ---
 
