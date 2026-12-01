@@ -1,6 +1,12 @@
-# Current OpenGuidePlatform adoption
+# OpenGuidePlatform adoption
 
-The site selects **v2.2.0-Preview.1**, platform ring **preview**, through `.OpenGuidePlatform/settings.yaml`. Generated adapters and skills are updated by the coordinated installer. The existing single-job workflow remains site-owned (`site.workflow: site-owned`), preserving its triggers, deployment conditions and concurrency policy.
+## Current installation: stable OGP v2.2.2
+
+The coordinated updater selects published stable OGP `v2.2.2`, source `e9c41e08a8536f7374877e89c58a799ddaf8855f`, with platform ring `production`. Its full Linux release pipeline passed before adoption. Site delivery environments remain independent of the platform ring. Preview OGP requires explicit, exact, expiring operator approval for temporary testing; production rejects previews. See the task PR for consumer build and hosted verification evidence.
+
+## Historical attribution adoption
+
+The earlier adoption selected **v2.2.0-Preview.1**, platform ring **preview**, through `.OpenGuidePlatform/settings.yaml`. Generated adapters and skills are updated by the coordinated installer. The existing single-job workflow remains site-owned (`site.workflow: site-owned`), preserving its triggers, deployment conditions and concurrency policy.
 
 Attribution lives under each guide's `contentRoot/data`: `contributors.yml` and `translators.<lang>.yml`. The 113 files retain their bytes and language suffixes. Preserve edition credit selections, guide bodies and supplied PDFs. Site contributor filters explicitly retain existing roles and `guideCover` selections.
 
