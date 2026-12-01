@@ -1,19 +1,19 @@
 delivery:
   local:
-    environment: local
     url: http://localhost:1313/
-  production:
-    environment: production
-    url: https://ashy-glacier-04fc55110.5.azurestaticapps.net/
+    environment: local
   canary:
-    environment: canary-{pr}
     url: https://ashy-glacier-04fc55110-canary{pr}.centralus.5.azurestaticapps.net/
+    environment: canary-{pr}
+  production:
+    url: https://ashy-glacier-04fc55110.5.azurestaticapps.net/
+    environment: production
   preview:
-    environment: preview
     url: https://ashy-glacier-04fc55110-preview.centralus.5.azurestaticapps.net/
+    environment: preview
 platform:
-  version: v2.2.2
   ring: production
+  version: v2.2.3
 site:
-  workflow: site-owned
   source: site
+  workflow: site-owned
