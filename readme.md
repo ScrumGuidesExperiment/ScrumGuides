@@ -43,7 +43,7 @@ The site uses the coordinated OGP installation. Guide-local attribution adoption
 
 ## Getting started
 
-OpenGuidePlatform **v2.2.0-Preview.1** is installed with platform ring `preview`. Use the root build commands in [the current adoption record](docs/adoption.md). Each guide owns `site/content/<guide>/data/contributors.yml` and `translators.<lang>.yml`. Preserve edition scopes and supplied PDFs.
+OpenGuidePlatform **v2.2.2** is installed with platform ring `production`. Use the root build commands in [the current adoption record](docs/adoption.md). Each guide owns `site/content/<guide>/data/contributors.yml` and `translators.<lang>.yml`. Preserve edition scopes and supplied PDFs.
 
 ## Before any guide text goes in
 
